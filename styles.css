@@ -1,0 +1,152 @@
+/* GALAXY BACKGROUND */
+html {
+  background: #030014;
+}
+
+body {
+  background: transparent !important;
+  color: #00f5ff;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+/* Animated galaxy and stars */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -20%;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(1px 1px at 20px 30px, white, transparent),
+    radial-gradient(2px 2px at 80px 100px, #a8d8ff, transparent),
+    radial-gradient(1px 1px at 150px 70px, white, transparent),
+    radial-gradient(2px 2px at 220px 180px, #d8b4fe, transparent),
+    radial-gradient(1px 1px at 280px 250px, white, transparent),
+    radial-gradient(ellipse at 20% 30%, #431578, transparent 50%),
+    radial-gradient(ellipse at 80% 70%, #123a85, transparent 50%),
+    radial-gradient(ellipse at 60% 20%, #52134f, transparent 40%),
+    #030014;
+
+  background-size:
+    300px 300px,
+    350px 350px,
+    250px 250px,
+    400px 400px,
+    320px 320px,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%;
+
+  animation: galaxy-drift 45s ease-in-out infinite alternate;
+}
+
+/* Slow background movement */
+@keyframes galaxy-drift {
+  from {
+    transform: translate(-2%, -2%) scale(1);
+  }
+  to {
+    transform: translate(2%, 2%) scale(1.1);
+  }
+}
+
+/* Neon main title */
+h1 {
+  color: #00ffff !important;
+  font-size: 48px;
+  font-weight: 600;
+  text-shadow:
+    0 0 8px #00ffff,
+    0 0 20px #0088ff;
+}
+
+/* Neon purple section headings */
+h2 {
+  color: #d580ff !important;
+  font-weight: 600;
+  border-bottom: 1px solid #a855f7;
+  padding-bottom: 8px;
+  text-shadow: 0 0 10px #a855f7;
+}
+
+/* Subheadings */
+h3, h4 {
+  color: #ff80df !important;
+  font-weight: 600;
+  text-shadow: 0 0 8px #ff00cc;
+}
+
+/* Medium-bold neon body text */
+p, li, strong {
+  color: #8af5ff;
+  font-weight: 600;
+  text-shadow: 0 0 5px #00c8ff55;
+}
+
+/* Navigation bar */
+.navbar {
+  background: rgba(5, 0, 25, 0.85) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #00ffff;
+  box-shadow: 0 0 15px #00ffff44;
+}
+
+/* Navigation text */
+.navbar-brand, .nav-link {
+  color: #00ffff !important;
+  font-weight: 600;
+  text-shadow: 0 0 8px #00ffff;
+}
+
+/* Navigation hover effect */
+.nav-link:hover {
+  color: #ff00ff !important;
+  text-shadow: 0 0 15px #ff00ff;
+}
+
+/* Subtitle */
+.subtitle {
+  color: #d580ff !important;
+  font-weight: 600;
+  text-shadow: 0 0 8px #a855f7;
+}
+
+/* Translucent content panel */
+main {
+  background: rgba(5, 0, 25, 0.55);
+  backdrop-filter: blur(4px);
+  border: 1px solid #8b5cf655;
+  border-radius: 18px;
+  padding: 35px;
+  margin-top: 30px;
+  box-shadow: 0 0 30px #8b5cf722;
+}
+
+/* Links */
+a {
+  color: #ff80df;
+  font-weight: 600;
+}
+
+/* Glowing image borders */
+main img {
+  border-radius: 15px;
+  border: 2px solid #00ffff;
+  box-shadow: 0 0 20px #00ffff66;
+}
+
+/* Transparent Quarto containers */
+#quarto-content {
+  background: transparent !important;
+}
+
+/* Accessibility: reduce movement when requested */
+@media (prefers-reduced-motion: reduce) {
+  body::before {
+    animation: none;
+  }
+}
